@@ -10,7 +10,6 @@ import {
   Sheet, 
   Upload, 
   Download, 
-  Sync, 
   ExternalLink, 
   CheckCircle, 
   AlertCircle,
@@ -380,7 +379,7 @@ const GoogleSheetsIntegration = ({ contracts, onDataImport }) => {
                       ) : syncStatus === 'error' ? (
                         <AlertCircle className="w-4 h-4 mr-2" />
                       ) : (
-                        <Sync className="w-4 h-4 mr-2" />
+                        <RefreshCw className="w-4 h-4 mr-2" />
                       )}
                       {syncStatus === 'syncing' ? 'Syncing...' : 
                        syncStatus === 'success' ? 'Synced' :
