@@ -7,10 +7,12 @@ import { Input } from '@/components/ui/input.jsx'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select.jsx'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table.jsx'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, PieChart, Pie, Cell, LineChart, Line } from 'recharts'
-import { Search, Filter, Plus, Download, Eye, Edit, DollarSign, FileText, Users, TrendingUp } from 'lucide-react'
-import PaymentCalculator from './components/PaymentCalculator.jsx'
+import { Search, Filter, Plus, Download, Eye, Edit, DollarSign, FileText, Users, TrendingUp, FileSpreadsheet, FileDown } from 'lucide-react'
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu.jsx'
+import EnhancedPaymentCalculator from './components/EnhancedPaymentCalculator.jsx'
 import ServiceBreakdown from './components/ServiceBreakdown.jsx'
 import EnhancedAnalytics from './components/EnhancedAnalytics.jsx'
+import { exportToExcel, exportToCSV } from './utils/exportUtils.js'
 import contractData from './assets/enhanced_contract_data.json'
 import './App.css'
 
@@ -81,6 +83,21 @@ function App() {
     { name: 'In Process', value: (summary.total_contracts || 0) - (summary.signed_contracts || 0) }
   ]
 
+  // Export handlers
+  const handleExportExcel = () => {
+    const success = exportToExcel(filteredContracts, `${selectedSheet}_contracts.xlsx`)
+    if (success) {
+      console.log('Excel export successful')
+    }
+  }
+
+  const handleExportCSV = () => {
+    const success = exportToCSV(filteredContracts, `${selectedSheet}_contracts.csv`)
+    if (success) {
+      console.log('CSV export successful')
+    }
+  }
+
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
@@ -102,10 +119,24 @@ function App() {
                   ))}
                 </SelectContent>
               </Select>
-              <Button variant="outline" size="sm">
-                <Download className="w-4 h-4 mr-2" />
-                Export
-              </Button>
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" size="sm">
+                    <Download className="w-4 h-4 mr-2" />
+                    Export
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent>
+                  <DropdownMenuItem onClick={handleExportExcel}>
+                    <FileSpreadsheet className="w-4 h-4 mr-2" />
+                    Export to Excel
+                  </DropdownMenuItem>
+                  <DropdownMenuItem onClick={handleExportCSV}>
+                    <FileDown className="w-4 h-4 mr-2" />
+                    Export to CSV
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
             </div>
           </div>
         </div>
@@ -298,7 +329,7 @@ function App() {
 
           {/* Payments Tab */}
           <TabsContent value="payments" className="space-y-6">
-            <PaymentCalculator contracts={filteredContracts} />
+            <EnhancedPaymentCalculator contracts={filteredContracts} />
           </TabsContent>
 
           {/* Services Tab */}
