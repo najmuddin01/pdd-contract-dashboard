@@ -1,0 +1,6296 @@
+{
+  "enhanced_data": {
+    "Jan25-Dec-25": [
+      {
+        "id": "contract_0",
+        "subject": "MOFA - AID - 24-25",
+        "reference": "C-30226-25",
+        "status": "Signed",
+        "date_signed": "2024-10-02 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30226-25",
+        "contract_value": 45105.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 38118.0
+          },
+          {
+            "type": "ODP",
+            "value": 38118.0
+          },
+          {
+            "type": "TSD",
+            "value": 6487.0
+          },
+          {
+            "type": "CSD",
+            "value": 500.0
+          }
+        ],
+        "calculated_installments": [
+          11276.25,
+          0,
+          0,
+          11276.25,
+          0,
+          0,
+          11276.25,
+          0,
+          0,
+          11276.25,
+          0,
+          0
+        ],
+        "existing_payments": [
+          11276.0,
+          11276.0,
+          11276.0,
+          11276.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2024-10-02 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_1",
+        "subject": "SVN",
+        "reference": "C-29604-25",
+        "status": "Signed",
+        "date_signed": "2025-01-09 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-29604-25",
+        "contract_value": 6000.0,
+        "duration_months": 5,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 6000.0
+          },
+          {
+            "type": "DEV",
+            "value": 6000.0
+          }
+        ],
+        "calculated_installments": [
+          3000.0,
+          1500.0,
+          900.0,
+          600.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          3000.0,
+          1500.0,
+          900.0,
+          600.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_2",
+        "subject": "Tama Plus - ODP Agreement",
+        "reference": "ODP-29787-25",
+        "status": "Signed",
+        "date_signed": "2025-02-03 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-29787-25",
+        "contract_value": 1950.0,
+        "duration_months": 3,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1950.0
+          },
+          {
+            "type": "ODP",
+            "value": 1950.0
+          }
+        ],
+        "calculated_installments": [
+          650.0,
+          650.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          650.0,
+          650.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-02 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_3",
+        "subject": "Kuwait Technical College - Corporate Website Contract",
+        "reference": "C-29759-25",
+        "status": "Signed",
+        "date_signed": "2025-02-09 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-29759-25",
+        "contract_value": 6500.0,
+        "duration_months": 4,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 6500.0
+          },
+          {
+            "type": "DEV",
+            "value": 6500.0
+          }
+        ],
+        "calculated_installments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-02-09 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_4",
+        "subject": "Warba Insurance - Suhub",
+        "reference": "CR-29890-25",
+        "status": "Signed",
+        "date_signed": "2025-02-17 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-29890-25",
+        "contract_value": 1000.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "Suhub",
+            "value": 1000.0
+          }
+        ],
+        "calculated_installments": [
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-02-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_5",
+        "subject": "Klinik CR#4 v2.0",
+        "reference": "CR-29890-25",
+        "status": "Signed",
+        "date_signed": "2025-02-19 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-29890-25",
+        "contract_value": 1200.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1200.0
+          },
+          {
+            "type": "CR",
+            "value": 1200.0
+          }
+        ],
+        "calculated_installments": [
+          1200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          1200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-02-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_6",
+        "subject": "CAPT 2025-2024_2",
+        "reference": "C-29916-25",
+        "status": "Signed",
+        "date_signed": "2025-03-02 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-29916-25",
+        "contract_value": 35000.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 35000.0
+          },
+          {
+            "type": "ODP",
+            "value": 35000.0
+          }
+        ],
+        "calculated_installments": [
+          35000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          35000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-01-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Letter Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_7",
+        "subject": "MOCI Renewal - Website Enhacements & Maintenance (1 year Extension -29/2023-2024)",
+        "reference": "C-29717-25",
+        "status": "Signed",
+        "date_signed": "2025-03-09 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-29717-25",
+        "contract_value": 39000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 29400.0
+          },
+          {
+            "type": "ODP",
+            "value": 29400.0
+          },
+          {
+            "type": "CSD",
+            "value": 9600.0
+          }
+        ],
+        "calculated_installments": [
+          9750.0,
+          0,
+          0,
+          9750.0,
+          0,
+          0,
+          9750.0,
+          0,
+          0,
+          9750.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          9750.0,
+          9750.0,
+          9750.0,
+          9750.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-01-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_8",
+        "subject": "Shuwaikh Gate Holding Corporate Website",
+        "reference": "C-29979-25",
+        "status": "Signed",
+        "date_signed": "2025-03-13 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-29979-25",
+        "contract_value": 4500.0,
+        "duration_months": 3,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 4500.0
+          },
+          {
+            "type": "DEV",
+            "value": 4500.0
+          }
+        ],
+        "calculated_installments": [
+          2250.0,
+          1125.0,
+          675.0,
+          450.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          2250.0,
+          1125.0,
+          675.0,
+          450.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-13 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_9",
+        "subject": "ODP Agreement for DAWI ODP",
+        "reference": "ODP-29985-25",
+        "status": "Signed",
+        "date_signed": "2025-03-17 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-29985-25",
+        "contract_value": 18880.0,
+        "duration_months": 3,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 18880.0
+          },
+          {
+            "type": "ODP",
+            "value": 18880.0
+          }
+        ],
+        "calculated_installments": [
+          6293.333333333333,
+          6293.333333333333,
+          6293.333333333333,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          4720.0,
+          4720.0,
+          4720.0,
+          4720.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-13 00:00:00",
+        "notes": "Old-ODP agremeent",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_10",
+        "subject": "CAPT - Direct Order 011",
+        "reference": "C-30159-25",
+        "status": "Signed",
+        "date_signed": "2025-03-17 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30159-25",
+        "contract_value": 26000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 26000.0
+          },
+          {
+            "type": "MA",
+            "value": 26000.0
+          }
+        ],
+        "calculated_installments": [
+          6500.0,
+          0,
+          0,
+          6500.0,
+          0,
+          0,
+          6500.0,
+          0,
+          0,
+          6500.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6500.0,
+          6500.0,
+          6500.0,
+          6500.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-17 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_11",
+        "subject": "CAIT - website development and maintenance Contract",
+        "reference": "C-30059-25",
+        "status": "Signed",
+        "date_signed": "2025-03-25 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30059-25",
+        "contract_value": 37900.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 37900.0
+          },
+          {
+            "type": "ODP",
+            "value": 37900.0
+          }
+        ],
+        "calculated_installments": [
+          9475.0,
+          0,
+          0,
+          9475.0,
+          0,
+          0,
+          9475.0,
+          0,
+          0,
+          9475.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          9475.0,
+          9475.0,
+          9475.0,
+          9475.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_12",
+        "subject": "Salhia Real Estate Company-Centralized CMS for Multi-Websites",
+        "reference": "C-29977-25",
+        "status": "Signed",
+        "date_signed": "2025-04-09 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-29977-25",
+        "contract_value": 8900.0,
+        "duration_months": 6,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 8900.0
+          },
+          {
+            "type": "DEV",
+            "value": 8900.0
+          }
+        ],
+        "calculated_installments": [
+          4450.0,
+          2225.0,
+          1335.0,
+          890.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          4450.0,
+          2225.0,
+          1335.0,
+          890.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-09 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_13",
+        "subject": "Opa Avenue CR \"130610\" V1.0",
+        "reference": "CR-30022-25",
+        "status": "Signed",
+        "date_signed": "2025-04-09 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "CR-30022-25",
+        "contract_value": 9980.0,
+        "duration_months": 2,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 9980.0
+          },
+          {
+            "type": "CR",
+            "value": 9980.0
+          }
+        ],
+        "calculated_installments": [
+          9980.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          9980.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-09 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_14",
+        "subject": "La Plus Belle - Delivery Provider Integration CR v2.0 [Mapped to Ticket CR#131564]",
+        "reference": "CR-30104-25",
+        "status": "Signed",
+        "date_signed": "2025-04-15 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30104-25",
+        "contract_value": 1000.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1000.0
+          },
+          {
+            "type": "CR",
+            "value": 1000.0
+          }
+        ],
+        "calculated_installments": [
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-15 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_15",
+        "subject": "LOSE|GAIN Mobile Apps Contract",
+        "reference": "C-30168-25",
+        "status": "Signed",
+        "date_signed": "2025-04-22 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30168-25",
+        "contract_value": 22000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 22000.0
+          },
+          {
+            "type": "DEV",
+            "value": 22000.0
+          }
+        ],
+        "calculated_installments": [
+          11000.0,
+          5500.0,
+          3300.0,
+          2200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6600.0,
+          4400.0,
+          4400.0,
+          3300.0,
+          3300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-21 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_16",
+        "subject": "ABK CR#15 (mapped to #127950) v1.0",
+        "reference": "CR-29760-25",
+        "status": "Signed",
+        "date_signed": "2025-04-28 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-29760-25",
+        "contract_value": 390.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 390.0
+          },
+          {
+            "type": "CR",
+            "value": 390.0
+          }
+        ],
+        "calculated_installments": [
+          390.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          390.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-28 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_17",
+        "subject": "SGH - Olddaimond Website",
+        "reference": "C-30219-25",
+        "status": "Signed",
+        "date_signed": "2025-04-29 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30219-25",
+        "contract_value": 1500.0,
+        "duration_months": 2,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1500.0
+          },
+          {
+            "type": "DEV",
+            "value": 1500.0
+          }
+        ],
+        "calculated_installments": [
+          750.0,
+          375.0,
+          225.0,
+          150.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          750.0,
+          375.0,
+          225.0,
+          150.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-29 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_18",
+        "subject": "Split App",
+        "reference": "C-30231-25",
+        "status": "Signed",
+        "date_signed": "2025-04-30 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30231-25",
+        "contract_value": 43000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 43000.0
+          },
+          {
+            "type": "DEV",
+            "value": 43000.0
+          }
+        ],
+        "calculated_installments": [
+          21500.0,
+          10750.0,
+          6450.0,
+          4300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          12900.0,
+          12900.0,
+          12900.0,
+          4300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_19",
+        "subject": "GIG Careers Form CR v1.1 [Mapped to Ticket CR#132755]",
+        "reference": "CR-30490-25",
+        "status": "Signed",
+        "date_signed": "2025-06-19 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-30490-25",
+        "contract_value": 800.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 800.0
+          },
+          {
+            "type": "CR",
+            "value": 800.0
+          }
+        ],
+        "calculated_installments": [
+          800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_20",
+        "subject": "Kuwait Reggio Center CR [Mapped to Ticket #133758 ]",
+        "reference": "CR-30306-25",
+        "status": "Signed",
+        "date_signed": "2025-05-15 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-30306-25",
+        "contract_value": 120.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 120.0
+          },
+          {
+            "type": "CR",
+            "value": 120.0
+          }
+        ],
+        "calculated_installments": [
+          120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-14 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_21",
+        "subject": "DAWI - Updated ODP Agreement",
+        "reference": "ODP-30342-25",
+        "status": "Signed",
+        "date_signed": "2025-05-20 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-30342-25",
+        "contract_value": 94080.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 94080.0
+          },
+          {
+            "type": "ODP",
+            "value": 94080.0
+          }
+        ],
+        "calculated_installments": [
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0
+        ],
+        "existing_payments": [
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0
+        ],
+        "contract_date": "2025-05-20 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_22",
+        "subject": "Flower Outler - App / Web",
+        "reference": "C-30347-25",
+        "status": "Signed",
+        "date_signed": "2025-05-22 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30347-25",
+        "contract_value": 20000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 20000.0
+          },
+          {
+            "type": "DEV",
+            "value": 20000.0
+          }
+        ],
+        "calculated_installments": [
+          10000.0,
+          5000.0,
+          3000.0,
+          2000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          10000.0,
+          5000.0,
+          3000.0,
+          2000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-22 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_23",
+        "subject": "SBFC - ODP",
+        "reference": "ODP-30399-25",
+        "status": "Signed",
+        "date_signed": "2025-06-01 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-30399-25",
+        "contract_value": 4950.0,
+        "duration_months": 12,
+        "payment_terms": "yearly",
+        "payment_terms_raw": "Yearly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 3950.0
+          },
+          {
+            "type": "ODP",
+            "value": 3950.0
+          },
+          {
+            "type": "TSD",
+            "value": 1000.0
+          }
+        ],
+        "calculated_installments": [
+          4950.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          4950.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_24",
+        "subject": "PADA - Web / Development",
+        "reference": "C-30494-25",
+        "status": "Signed",
+        "date_signed": "2025-06-17 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30494-25",
+        "contract_value": 38020.0,
+        "duration_months": 36,
+        "payment_terms": "yearly",
+        "payment_terms_raw": "Yearly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 38020.0
+          },
+          {
+            "type": "DEV",
+            "value": 38020.0
+          }
+        ],
+        "calculated_installments": [
+          38020.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          7605.0,
+          11408.0,
+          11408.0,
+          7605.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-16 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_25",
+        "subject": "Escape Land - Website and Mobile Apps",
+        "reference": "C-30465-25",
+        "status": "Signed",
+        "date_signed": "2025-06-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30465-25",
+        "contract_value": 24825.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 24825.0
+          },
+          {
+            "type": "DEV",
+            "value": 24825.0
+          }
+        ],
+        "calculated_installments": [
+          12412.5,
+          6206.25,
+          3723.75,
+          2482.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6206.0,
+          6206.0,
+          6206.0,
+          3723.0,
+          2484.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_26",
+        "subject": "Zain - ODP",
+        "reference": "ODP-30526-25",
+        "status": "Signed",
+        "date_signed": "2025-07-03 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-30526-25",
+        "contract_value": 51200.0,
+        "duration_months": 12,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 33840.0
+          },
+          {
+            "type": "ODP",
+            "value": 33840.0
+          },
+          {
+            "type": "TSD",
+            "value": 1129.0
+          },
+          {
+            "type": "CSD",
+            "value": 16231.0
+          }
+        ],
+        "calculated_installments": [
+          25600.0,
+          12800.0,
+          7680.0,
+          5120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          7680.0,
+          17920.0,
+          12800.0,
+          12800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-03 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_27",
+        "subject": "Aqarat - Website",
+        "reference": "C-30656-25",
+        "status": "Signed",
+        "date_signed": "2025-07-06 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30656-25",
+        "contract_value": 5250.0,
+        "duration_months": 5,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 5250.0
+          },
+          {
+            "type": "DEV",
+            "value": 5250.0
+          }
+        ],
+        "calculated_installments": [
+          2625.0,
+          1312.5,
+          787.5,
+          525.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          2625.0,
+          1312.5,
+          787.5,
+          525.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_28",
+        "subject": "ABK CR #17 [Mapped to CR#132037]",
+        "reference": "CR-30131-25",
+        "status": "Signed",
+        "date_signed": "2025-06-22 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30131-25",
+        "contract_value": 175.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 175.0
+          },
+          {
+            "type": "CR",
+            "value": 175.0
+          }
+        ],
+        "calculated_installments": [
+          175.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          175.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-22 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_29",
+        "subject": "Diwan Al Amiri - Multi Vendor App",
+        "reference": "C-30659-25",
+        "status": "Signed",
+        "date_signed": "2025-07-16 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30659-25",
+        "contract_value": 74000.0,
+        "duration_months": 8,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 74000.0
+          },
+          {
+            "type": "DEV",
+            "value": 74000.0
+          }
+        ],
+        "calculated_installments": [
+          37000.0,
+          18500.0,
+          11100.0,
+          7400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-16 00:00:00",
+        "notes": "nan",
+        "contract_link": "Award Letter",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_30",
+        "subject": "KISR - ODP - 2 Year",
+        "reference": "ODP-30658-25",
+        "status": "Signed",
+        "date_signed": "2025-08-12 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-30658-25",
+        "contract_value": 5040.0,
+        "duration_months": 24,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 5040.0
+          },
+          {
+            "type": "ODP",
+            "value": 5040.0
+          }
+        ],
+        "calculated_installments": [
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-20 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_31",
+        "subject": "Kuwait Investment Authority -KIA",
+        "reference": "C-30660-25",
+        "status": "Signed",
+        "date_signed": "2025-07-06 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30660-25",
+        "contract_value": 63000.0,
+        "duration_months": 9,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 63000.0
+          },
+          {
+            "type": "DEV",
+            "value": 63000.0
+          }
+        ],
+        "calculated_installments": [
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_32",
+        "subject": "Diwan Al amiri - Attendance system ( Signed Date May 15th 2025 )",
+        "reference": "C-30670-25",
+        "status": "Signed",
+        "date_signed": "2025-07-24 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30670-25",
+        "contract_value": 10000.0,
+        "duration_months": 6,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 10000.0
+          },
+          {
+            "type": "DEV",
+            "value": 10000.0
+          }
+        ],
+        "calculated_installments": [
+          5000.0,
+          2500.0,
+          1500.0,
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0.1,
+          0.2,
+          0.7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-14 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_33",
+        "subject": "MOFA - Embassy Corporate ( Letter Date 6th July 2025 )",
+        "reference": "C-30683-25",
+        "status": "Signed",
+        "date_signed": "2025-07-27 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30683-25",
+        "contract_value": 33030.0,
+        "duration_months": 12,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 33030.0
+          }
+        ],
+        "calculated_installments": [
+          16515.0,
+          8257.5,
+          4954.5,
+          3303.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "Contract Copy",
+        "contract_link": "Award Letter",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_34",
+        "subject": "National fund",
+        "reference": "C-30691-25",
+        "status": "Signed",
+        "date_signed": "2025-07-28 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30691-25",
+        "contract_value": 49000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 49000.0
+          },
+          {
+            "type": "ODP",
+            "value": 49000.0
+          }
+        ],
+        "calculated_installments": [
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          12250.0,
+          12250.0,
+          12250.0,
+          12250.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_35",
+        "subject": "GBK - Content Entry",
+        "reference": "C-30657-25",
+        "status": "Signed",
+        "date_signed": "2025-08-27 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "C-30657-25",
+        "contract_value": 15000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 15000.0
+          },
+          {
+            "type": "MA",
+            "value": 15000.0
+          }
+        ],
+        "calculated_installments": [
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          3750.0,
+          3750.0,
+          3750.0,
+          3750.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-05 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_36",
+        "subject": "ABK - Enhance UAE page",
+        "reference": "CR-30641-25",
+        "status": "Signed",
+        "date_signed": "2025-08-05 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30641-25",
+        "contract_value": 1050.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1050.0
+          },
+          {
+            "type": "CR",
+            "value": 1050.0
+          }
+        ],
+        "calculated_installments": [
+          1050.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          1050.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-05 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_37",
+        "subject": "ABK Wealth - Corporate Website PQ-30730-25",
+        "reference": "C-30841-25",
+        "status": "Signed",
+        "date_signed": "2025-08-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30841-25",
+        "contract_value": 6500.0,
+        "duration_months": 3,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 6500.0
+          },
+          {
+            "type": "DEV",
+            "value": 6500.0
+          }
+        ],
+        "calculated_installments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_38",
+        "subject": "Al-Ahli Bank of Kuwait Digital Brochure CR v1.0",
+        "reference": "CR-30842-25",
+        "status": "Signed",
+        "date_signed": "2025-08-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30842-25",
+        "contract_value": 400.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 400.0
+          },
+          {
+            "type": "CR",
+            "value": 400.0
+          }
+        ],
+        "calculated_installments": [
+          400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_39",
+        "subject": "GIG - Content update & Maintenance 2 years",
+        "reference": "MA-30796-25",
+        "status": "Signed",
+        "date_signed": "2025-09-07 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "MA-30796-25",
+        "contract_value": 6000.0,
+        "duration_months": 24,
+        "payment_terms": "advance",
+        "payment_terms_raw": "advance",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 6000.0
+          },
+          {
+            "type": "MA",
+            "value": 6000.0
+          }
+        ],
+        "calculated_installments": [
+          6000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-26 00:00:00",
+        "notes": "nan",
+        "contract_link": "MA-CO agreemnt",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_40",
+        "subject": "Humanize - ZERO CR",
+        "reference": "CR-30853-25",
+        "status": "Signed",
+        "date_signed": "2025-08-26 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "Cr-30853-25",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "zero",
+        "payment_terms_raw": "Zero Cost",
+        "services": [],
+        "calculated_installments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-26 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_41",
+        "subject": "Al Ateeqi Family corporate website",
+        "reference": "C-30931-25",
+        "status": "Signed",
+        "date_signed": "2025-09-15 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "C-30931-25",
+        "contract_value": 5500.0,
+        "duration_months": 4,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage Of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 5500.0
+          },
+          {
+            "type": "DEV",
+            "value": 5500.0
+          }
+        ],
+        "calculated_installments": [
+          2750.0,
+          1375.0,
+          825.0,
+          550.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          2750.0,
+          1375.0,
+          825.0,
+          550.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-15 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_42",
+        "subject": "ABK - CR",
+        "reference": "CR-30949-25",
+        "status": "Signed",
+        "date_signed": "2025-09-21 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "CR-30949-25",
+        "contract_value": 465.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advance",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 465.0
+          },
+          {
+            "type": "CR",
+            "value": 465.0
+          }
+        ],
+        "calculated_installments": [
+          465.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          465.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-21 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_43",
+        "subject": "KIC - CR",
+        "reference": "CR-31021-25",
+        "status": "under Process ",
+        "date_signed": "NaT",
+        "account_manager": "Omar",
+        "contract_number": "CR-31021-25",
+        "contract_value": 2405.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "advance",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 2405.0
+          },
+          {
+            "type": "CR",
+            "value": 2405.0
+          }
+        ],
+        "calculated_installments": [
+          2405.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          2405.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_44",
+        "subject": "Ride Safe App",
+        "reference": "C-30991-25",
+        "status": "under Process ",
+        "date_signed": "NaT",
+        "account_manager": "Omar",
+        "contract_number": "C-30991-25",
+        "contract_value": 32000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage Of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 32000.0
+          },
+          {
+            "type": "DEV",
+            "value": 32000.0
+          }
+        ],
+        "calculated_installments": [
+          16000.0,
+          8000.0,
+          4800.0,
+          3200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          16000.0,
+          8000.0,
+          4800.0,
+          3200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-28 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_45",
+        "subject": "NIC - IPO Platform",
+        "reference": "C-30876-25",
+        "status": "under Process ",
+        "date_signed": "NaT",
+        "account_manager": "Omar",
+        "contract_number": "C-30876-25",
+        "contract_value": 32000.0,
+        "duration_months": 5,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage Of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 32000.0
+          },
+          {
+            "type": "DEV",
+            "value": 32000.0
+          }
+        ],
+        "calculated_installments": [
+          16000.0,
+          8000.0,
+          4800.0,
+          3200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          16000.0,
+          8000.0,
+          4800.0,
+          3200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      }
+    ],
+    "May25-May-26": [
+      {
+        "id": "contract_0",
+        "subject": "LOSE|GAIN Mobile Apps Contract",
+        "reference": "C-30168-25",
+        "status": "Signed",
+        "date_signed": "2025-04-22 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30168-25",
+        "contract_value": 22000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 22000.0
+          },
+          {
+            "type": "DEV",
+            "value": 22000.0
+          }
+        ],
+        "calculated_installments": [
+          11000.0,
+          5500.0,
+          3300.0,
+          2200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6600.0,
+          4400.0,
+          4400.0,
+          3300.0,
+          3300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-21 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_1",
+        "subject": "ABK CR#15 (mapped to #127950) v1.0",
+        "reference": "CR-29760-25",
+        "status": "Signed",
+        "date_signed": "2025-04-28 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-29760-25",
+        "contract_value": 390.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 390.0
+          },
+          {
+            "type": "CR",
+            "value": 390.0
+          }
+        ],
+        "calculated_installments": [
+          390.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          390.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-28 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_2",
+        "subject": "SGH - Olddaimond Website",
+        "reference": "C-30219-25",
+        "status": "Signed",
+        "date_signed": "2025-04-29 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30219-25",
+        "contract_value": 1500.0,
+        "duration_months": 2,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1500.0
+          },
+          {
+            "type": "DEV",
+            "value": 1500.0
+          }
+        ],
+        "calculated_installments": [
+          750.0,
+          375.0,
+          225.0,
+          150.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          750.0,
+          375.0,
+          225.0,
+          150.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-29 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_3",
+        "subject": "Split App",
+        "reference": "C-30231-25",
+        "status": "Signed",
+        "date_signed": "2025-04-30 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30231-25",
+        "contract_value": 43000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 43000.0
+          },
+          {
+            "type": "DEV",
+            "value": 43000.0
+          }
+        ],
+        "calculated_installments": [
+          21500.0,
+          10750.0,
+          6450.0,
+          4300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          12900.0,
+          12900.0,
+          12900.0,
+          4300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_4",
+        "subject": "GIG Careers Form CR v1.1 [Mapped to Ticket CR#132755]",
+        "reference": "CR-30490-25",
+        "status": "Signed",
+        "date_signed": "2025-06-19 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-30490-25",
+        "contract_value": 800.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 800.0
+          },
+          {
+            "type": "CR",
+            "value": 800.0
+          }
+        ],
+        "calculated_installments": [
+          800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_5",
+        "subject": "Kuwait Reggio Center CR [Mapped to Ticket #133758 ]",
+        "reference": "CR-30306-25",
+        "status": "Signed",
+        "date_signed": "2025-05-15 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-30306-25",
+        "contract_value": 120.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 120.0
+          },
+          {
+            "type": "CR",
+            "value": 120.0
+          }
+        ],
+        "calculated_installments": [
+          120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-14 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_6",
+        "subject": "DAWI - Updated ODP Agreement",
+        "reference": "ODP-30342-25",
+        "status": "Signed",
+        "date_signed": "2025-05-20 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-30342-25",
+        "contract_value": 94080.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 94080.0
+          },
+          {
+            "type": "ODP",
+            "value": 94080.0
+          }
+        ],
+        "calculated_installments": [
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0
+        ],
+        "existing_payments": [
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0
+        ],
+        "contract_date": "2025-05-20 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_7",
+        "subject": "Flower Outler - App / Web",
+        "reference": "C-30347-25",
+        "status": "Signed",
+        "date_signed": "2025-05-22 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30347-25",
+        "contract_value": 20000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 20000.0
+          },
+          {
+            "type": "DEV",
+            "value": 20000.0
+          }
+        ],
+        "calculated_installments": [
+          10000.0,
+          5000.0,
+          3000.0,
+          2000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          10000.0,
+          5000.0,
+          3000.0,
+          2000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-22 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_8",
+        "subject": "SBFC - ODP",
+        "reference": "ODP-30399-25",
+        "status": "Signed",
+        "date_signed": "2025-06-01 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-30399-25",
+        "contract_value": 4950.0,
+        "duration_months": 12,
+        "payment_terms": "yearly",
+        "payment_terms_raw": "Yearly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 3950.0
+          },
+          {
+            "type": "ODP",
+            "value": 3950.0
+          },
+          {
+            "type": "TSD",
+            "value": 1000.0
+          }
+        ],
+        "calculated_installments": [
+          4950.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          4950.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_9",
+        "subject": "PADA - Web / Development",
+        "reference": "C-30494-25",
+        "status": "Signed",
+        "date_signed": "2025-06-17 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30494-25",
+        "contract_value": 38020.0,
+        "duration_months": 36,
+        "payment_terms": "yearly",
+        "payment_terms_raw": "Yearly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 38020.0
+          },
+          {
+            "type": "DEV",
+            "value": 38020.0
+          }
+        ],
+        "calculated_installments": [
+          38020.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          7605.0,
+          11408.0,
+          11408.0,
+          7605.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-16 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_10",
+        "subject": "Escape Land - Website and Mobile Apps",
+        "reference": "C-30465-25",
+        "status": "Signed",
+        "date_signed": "2025-06-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30465-25",
+        "contract_value": 24825.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 24825.0
+          },
+          {
+            "type": "DEV",
+            "value": 24825.0
+          }
+        ],
+        "calculated_installments": [
+          12412.5,
+          6206.25,
+          3723.75,
+          2482.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6206.0,
+          6206.0,
+          6206.0,
+          3723.0,
+          2484.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_11",
+        "subject": "Zain - ODP",
+        "reference": "ODP-30526-25",
+        "status": "Signed",
+        "date_signed": "2025-07-03 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-30526-25",
+        "contract_value": 51200.0,
+        "duration_months": 12,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 33840.0
+          },
+          {
+            "type": "ODP",
+            "value": 33840.0
+          },
+          {
+            "type": "TSD",
+            "value": 1129.0
+          },
+          {
+            "type": "CSD",
+            "value": 16231.0
+          }
+        ],
+        "calculated_installments": [
+          25600.0,
+          12800.0,
+          7680.0,
+          5120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          7680.0,
+          17920.0,
+          12800.0,
+          12800.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-03 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_12",
+        "subject": "Aqarat - Website",
+        "reference": "C-30656-25",
+        "status": "Signed",
+        "date_signed": "2025-07-06 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30656-25",
+        "contract_value": 5250.0,
+        "duration_months": 5,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 5250.0
+          },
+          {
+            "type": "DEV",
+            "value": 5250.0
+          }
+        ],
+        "calculated_installments": [
+          2625.0,
+          1312.5,
+          787.5,
+          525.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          2625.0,
+          1312.5,
+          787.5,
+          525.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_13",
+        "subject": "ABK CR #17 [Mapped to CR#132037]",
+        "reference": "CR-30131-25",
+        "status": "Signed",
+        "date_signed": "2025-06-22 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30131-25",
+        "contract_value": 175.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 175.0
+          },
+          {
+            "type": "CR",
+            "value": 175.0
+          }
+        ],
+        "calculated_installments": [
+          175.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          175.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-22 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_14",
+        "subject": "Diwan Al Amiri - Multi Vendor App",
+        "reference": "C-30659-25",
+        "status": "Signed",
+        "date_signed": "2025-07-16 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30659-25",
+        "contract_value": 74000.0,
+        "duration_months": 8,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 74000.0
+          },
+          {
+            "type": "DEV",
+            "value": 74000.0
+          }
+        ],
+        "calculated_installments": [
+          37000.0,
+          18500.0,
+          11100.0,
+          7400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-16 00:00:00",
+        "notes": "nan",
+        "contract_link": "Award Letter",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_15",
+        "subject": "KISR - ODP - 2 Year",
+        "reference": "ODP-30658-25",
+        "status": "Signed",
+        "date_signed": "2025-08-12 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-30658-25",
+        "contract_value": 5040.0,
+        "duration_months": 24,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 5040.0
+          },
+          {
+            "type": "ODP",
+            "value": 5040.0
+          }
+        ],
+        "calculated_installments": [
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          630.0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-20 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_16",
+        "subject": "Kuwait Investment Authority -KIA",
+        "reference": "C-30660-25",
+        "status": "Signed",
+        "date_signed": "2025-07-06 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30660-25",
+        "contract_value": 63000.0,
+        "duration_months": 9,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 63000.0
+          },
+          {
+            "type": "DEV",
+            "value": 63000.0
+          }
+        ],
+        "calculated_installments": [
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0,
+          5250.0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_17",
+        "subject": "Diwan Al amiri - Attendance system ( Signed Date May 15th 2025 )",
+        "reference": "C-30670-25",
+        "status": "Signed",
+        "date_signed": "2025-07-24 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30670-25",
+        "contract_value": 10000.0,
+        "duration_months": 6,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 10000.0
+          },
+          {
+            "type": "DEV",
+            "value": 10000.0
+          }
+        ],
+        "calculated_installments": [
+          5000.0,
+          2500.0,
+          1500.0,
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0.1,
+          0.2,
+          0.7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-14 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_18",
+        "subject": "MOFA - Embassy Corporate ( Letter Date 6th July 2025 )",
+        "reference": "C-30683-25",
+        "status": "Signed",
+        "date_signed": "2025-07-27 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30683-25",
+        "contract_value": 33028.0,
+        "duration_months": 12,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 33028.0
+          },
+          {
+            "type": "DEV",
+            "value": 33028.0
+          }
+        ],
+        "calculated_installments": [
+          16514.0,
+          8257.0,
+          4954.2,
+          3302.8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "Award Letter",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_19",
+        "subject": "National fund",
+        "reference": "C-30691-25",
+        "status": "Signed",
+        "date_signed": "2025-07-28 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30691-25",
+        "contract_value": 49000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 49000.0
+          },
+          {
+            "type": "ODP",
+            "value": 49000.0
+          }
+        ],
+        "calculated_installments": [
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          12250.0,
+          12250.0,
+          12250.0,
+          12250.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_20",
+        "subject": "GBK - Content Entry",
+        "reference": "C-30657-25",
+        "status": "Signed",
+        "date_signed": "2025-08-27 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "C-30657-25",
+        "contract_value": 15000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          3750.0,
+          3750.0,
+          3750.0,
+          3750.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-05 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_21",
+        "subject": "ABK - Enhance UAE page",
+        "reference": "CR-30641-25",
+        "status": "Signed",
+        "date_signed": "2025-08-05 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30641-25",
+        "contract_value": 1050.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 1050.0
+          },
+          {
+            "type": "CR",
+            "value": 1050.0
+          }
+        ],
+        "calculated_installments": [
+          1050.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          1050.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-05 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_22",
+        "subject": "ABK Wealth - Corporate Website PQ-30730-25",
+        "reference": "C-30841-25",
+        "status": "Signed",
+        "date_signed": "2025-08-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30841-25",
+        "contract_value": 6500.0,
+        "duration_months": 3,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 6500.0
+          },
+          {
+            "type": "DEV",
+            "value": 6500.0
+          }
+        ],
+        "calculated_installments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_23",
+        "subject": "Al-Ahli Bank of Kuwait Digital Brochure CR v1.0",
+        "reference": "CR-30842-25",
+        "status": "Signed",
+        "date_signed": "2025-08-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30842-25",
+        "contract_value": 400.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [
+          {
+            "type": "PDD",
+            "value": 400.0
+          },
+          {
+            "type": "CR",
+            "value": 400.0
+          }
+        ],
+        "calculated_installments": [
+          400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_24",
+        "subject": "GIG - Content update & Maintenance 2 years",
+        "reference": "MA-30796-25",
+        "status": "Signed",
+        "date_signed": "2025-09-07 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "MA-30796-25",
+        "contract_value": 6000.0,
+        "duration_months": 24,
+        "payment_terms": "advance",
+        "payment_terms_raw": "advance",
+        "services": [
+          {
+            "type": "MA",
+            "value": 6000.0
+          }
+        ],
+        "calculated_installments": [
+          6000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          6000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-26 00:00:00",
+        "notes": "nan",
+        "contract_link": "MA-CO agreemnt",
+        "whmc_link": "Profile"
+      }
+    ],
+    "Copy of Sheet1": [
+      {
+        "id": "contract_0",
+        "subject": "MOFA - AID - 24-25",
+        "reference": "C-30226-25",
+        "status": "Signed",
+        "date_signed": "2024-10-02 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30226-25",
+        "contract_value": 45105.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          11276.25,
+          0,
+          0,
+          11276.25,
+          0,
+          0,
+          11276.25,
+          0,
+          0,
+          11276.25,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2024-10-02 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_1",
+        "subject": "SVN",
+        "reference": "C-29604-25",
+        "status": "Signed",
+        "date_signed": "2025-01-09 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-29604-25",
+        "contract_value": 6000.0,
+        "duration_months": 5,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          3000.0,
+          1500.0,
+          900.0,
+          600.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-09-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_2",
+        "subject": "Tama Plus - ODP Agreement",
+        "reference": "ODP-29787-25",
+        "status": "Signed",
+        "date_signed": "2025-02-03 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-29787-25",
+        "contract_value": 1950.0,
+        "duration_months": 3,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [],
+        "calculated_installments": [
+          650.0,
+          650.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-02 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_3",
+        "subject": "Kuwait Technical College - Corporate Website Contract",
+        "reference": "C-29759-25",
+        "status": "Signed",
+        "date_signed": "2025-02-09 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-29759-25",
+        "contract_value": 6500.0,
+        "duration_months": 4,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-02-09 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_4",
+        "subject": "Warba Insurance - Suhub",
+        "reference": "CR-29890-25",
+        "status": "Signed",
+        "date_signed": "2025-02-17 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-29890-25",
+        "contract_value": 1000.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-02-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_5",
+        "subject": "Klinik CR#4 v2.0",
+        "reference": "CR-29890-25",
+        "status": "Signed",
+        "date_signed": "2025-02-19 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-29890-25",
+        "contract_value": 1200.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          1200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-02-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_6",
+        "subject": "CAPT 2025-2024_2",
+        "reference": "C-29916-25",
+        "status": "Signed",
+        "date_signed": "2025-03-02 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-29916-25",
+        "contract_value": 35000.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          35000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-01-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Letter Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_7",
+        "subject": "MOCI Renewal - Website Enhacements & Maintenance (1 year Extension -29/2023-2024)",
+        "reference": "C-29717-25",
+        "status": "Signed",
+        "date_signed": "2025-03-09 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-29717-25",
+        "contract_value": 39000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          9750.0,
+          0,
+          0,
+          9750.0,
+          0,
+          0,
+          9750.0,
+          0,
+          0,
+          9750.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-01-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_8",
+        "subject": "Shuwaikh Gate Holding Corporate Website",
+        "reference": "C-29979-25",
+        "status": "Signed",
+        "date_signed": "2025-03-13 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-29979-25",
+        "contract_value": 4500.0,
+        "duration_months": 3,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          2250.0,
+          1125.0,
+          675.0,
+          450.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-13 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_9",
+        "subject": "ODP Agreement for DAWI ODP",
+        "reference": "ODP-29985-25",
+        "status": "Signed",
+        "date_signed": "2025-03-17 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-29985-25",
+        "contract_value": 18880.0,
+        "duration_months": 3,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [],
+        "calculated_installments": [
+          6293.333333333333,
+          6293.333333333333,
+          6293.333333333333,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-13 00:00:00",
+        "notes": "Old-ODP agremeent",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_10",
+        "subject": "CAPT - Direct Order 011",
+        "reference": "C-30159-25",
+        "status": "Signed",
+        "date_signed": "2025-03-17 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30159-25",
+        "contract_value": 26000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          6500.0,
+          0,
+          0,
+          6500.0,
+          0,
+          0,
+          6500.0,
+          0,
+          0,
+          6500.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-17 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_11",
+        "subject": "CAIT - website development and maintenance Contract",
+        "reference": "C-30059-25",
+        "status": "Signed",
+        "date_signed": "2025-03-25 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30059-25",
+        "contract_value": 37900.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          9475.0,
+          0,
+          0,
+          9475.0,
+          0,
+          0,
+          9475.0,
+          0,
+          0,
+          9475.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-03-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_12",
+        "subject": "Salhia Real Estate Company-Centralized CMS for Multi-Websites",
+        "reference": "C-29977-25",
+        "status": "Signed",
+        "date_signed": "2025-04-09 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-29977-25",
+        "contract_value": 8900.0,
+        "duration_months": 6,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          4450.0,
+          2225.0,
+          1335.0,
+          890.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-09 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_13",
+        "subject": "Opa Avenue CR \"130610\" V1.0",
+        "reference": "CR-30022-25",
+        "status": "Signed",
+        "date_signed": "2025-04-09 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "CR-30022-25",
+        "contract_value": 9980.0,
+        "duration_months": 2,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          9980,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-09 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_14",
+        "subject": "La Plus Belle - Delivery Provider Integration CR v2.0 [Mapped to Ticket CR#131564]",
+        "reference": "CR-30104-25",
+        "status": "Signed",
+        "date_signed": "2025-04-15 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-30104-25",
+        "contract_value": 1000.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-15 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_15",
+        "subject": "LOSE|GAIN Mobile Apps Contract",
+        "reference": "C-30168-25",
+        "status": "Signed",
+        "date_signed": "2025-04-22 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30168-25",
+        "contract_value": 22000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          11000.0,
+          5500.0,
+          3300.0,
+          2200.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-21 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_16",
+        "subject": "ABK CR#15 (mapped to #127950) v1.0",
+        "reference": "CR-29760-25",
+        "status": "Signed",
+        "date_signed": "2025-04-28 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "CR-29760-25",
+        "contract_value": 390.0,
+        "duration_months": 1,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          390,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-28 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_17",
+        "subject": "SGH - Olddaimond Website",
+        "reference": "C-30219-25",
+        "status": "Signed",
+        "date_signed": "2025-04-29 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30219-25",
+        "contract_value": 1500.0,
+        "duration_months": 2,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          750.0,
+          375.0,
+          225.0,
+          150.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-04-29 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_18",
+        "subject": "Split App",
+        "reference": "C-30231-25",
+        "status": "Signed",
+        "date_signed": "2025-04-30 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30231-25",
+        "contract_value": 43000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          21500.0,
+          10750.0,
+          6450.0,
+          4300.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_19",
+        "subject": "GIG Careers Form CR v1.1 [Mapped to Ticket CR#132755]",
+        "reference": "CR-30490-25",
+        "status": "Signed",
+        "date_signed": "2025-06-19 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-30490-25",
+        "contract_value": 800.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          800,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-19 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_20",
+        "subject": "Kuwait Reggio Center CR [Mapped to Ticket #133758 ]",
+        "reference": "CR-30306-25",
+        "status": "Signed",
+        "date_signed": "2025-05-15 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "CR-30306-25",
+        "contract_value": 120.0,
+        "duration_months": 12,
+        "payment_terms": "advance",
+        "payment_terms_raw": "Advanced",
+        "services": [],
+        "calculated_installments": [
+          120,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-14 00:00:00",
+        "notes": "nan",
+        "contract_link": "CR Agreement",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_21",
+        "subject": "DAWI - Updated ODP Agreement",
+        "reference": "ODP-30342-25",
+        "status": "Signed",
+        "date_signed": "2025-05-20 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-30342-25",
+        "contract_value": 94080.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [],
+        "calculated_installments": [
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0,
+          7840.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-20 00:00:00",
+        "notes": "nan",
+        "contract_link": "ODP Agreement ",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_22",
+        "subject": "Flower Outler - App / Web",
+        "reference": "C-30347-25",
+        "status": "Signed",
+        "date_signed": "2025-05-22 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "C-30347-25",
+        "contract_value": 20000.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          10000.0,
+          5000.0,
+          3000.0,
+          2000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-22 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_23",
+        "subject": "GIG Careers Portal CR v1.0 [Mapped to Ticket #133913]",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_24",
+        "subject": "SBFC - ODP",
+        "reference": "ODP-30399-25",
+        "status": "Signed",
+        "date_signed": "2025-06-01 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-30399-25",
+        "contract_value": 4950.0,
+        "duration_months": 12,
+        "payment_terms": "yearly",
+        "payment_terms_raw": "Yearly",
+        "services": [],
+        "calculated_installments": [
+          4950,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-01 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_25",
+        "subject": "PADA - Web / Development",
+        "reference": "C-30494-25",
+        "status": "Signed",
+        "date_signed": "2025-06-17 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30494-25",
+        "contract_value": 38020.0,
+        "duration_months": 36,
+        "payment_terms": "yearly",
+        "payment_terms_raw": "Yearly",
+        "services": [],
+        "calculated_installments": [
+          38020,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-16 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_26",
+        "subject": "UGCC CR",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_27",
+        "subject": "GIG - CR",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_28",
+        "subject": "Escape Land - Website and Mobile Apps",
+        "reference": "C-30465-25",
+        "status": "Signed",
+        "date_signed": "2025-06-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30465-25",
+        "contract_value": 24825.0,
+        "duration_months": 7,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          12412.5,
+          6206.25,
+          3723.75,
+          2482.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-30 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract Link",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_29",
+        "subject": "Zain - ODP",
+        "reference": "ODP-30526-25",
+        "status": "Signed",
+        "date_signed": "2025-07-03 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "ODP-30526-25",
+        "contract_value": 51200.0,
+        "duration_months": 12,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [
+          {
+            "type": "ODP",
+            "value": 33840.0
+          }
+        ],
+        "calculated_installments": [
+          25600.0,
+          12800.0,
+          7680.0,
+          5120.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-03 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_30",
+        "subject": "Aqarat - Website",
+        "reference": "C-30656-25",
+        "status": "Signed",
+        "date_signed": "2025-07-06 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30656-25",
+        "contract_value": 5250.0,
+        "duration_months": 5,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          2625.0,
+          1312.5,
+          787.5,
+          525.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_31",
+        "subject": "ABK CR #17 [Mapped to CR#132037]",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_32",
+        "subject": "Great Portland \"SAKAN\" - CR (Mapped to CR Ticket #135254)",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_33",
+        "subject": "ABK \"Revamp Discounts Page\" CR v1.0",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_34",
+        "subject": "Al-Ahli Bank of Kuwait Digital Brochure CR v1.0",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_35",
+        "subject": "Diwan Al Amiri - Multi Vendor App",
+        "reference": "C-30659-25",
+        "status": "Signed",
+        "date_signed": "2025-07-16 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30659-25",
+        "contract_value": 74000.0,
+        "duration_months": 8,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          37000.0,
+          18500.0,
+          11100.0,
+          7400.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-16 00:00:00",
+        "notes": "nan",
+        "contract_link": "Award Letter",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_36",
+        "subject": "KISR - ODP - 2 Year",
+        "reference": "ODP-30658-25",
+        "status": "Signed",
+        "date_signed": "2025-08-12 00:00:00",
+        "account_manager": "Najim",
+        "contract_number": "ODP-30658-25",
+        "contract_value": 5040.0,
+        "duration_months": 24,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0,
+          1260.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-20 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_37",
+        "subject": "Kuwait Investment Authority -KIA",
+        "reference": "C-30660-25",
+        "status": "Signed",
+        "date_signed": "2025-07-06 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30660-25",
+        "contract_value": 63000.0,
+        "duration_months": 9,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "Monthly",
+        "services": [],
+        "calculated_installments": [
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          7000.0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_38",
+        "subject": "Diwan Al amiri - Attendance system ( Signed Date May 15th 2025 )",
+        "reference": "C-30670-25",
+        "status": "Signed",
+        "date_signed": "2025-07-24 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30670-25",
+        "contract_value": 10000.0,
+        "duration_months": 6,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          5000.0,
+          2500.0,
+          1500.0,
+          1000.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-05-14 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_39",
+        "subject": "MOFA - Embassy Corporate ( Letter Date 6th July 2025 )",
+        "reference": "C-30683-25",
+        "status": "Signed",
+        "date_signed": "2025-07-27 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30683-25",
+        "contract_value": 33028.0,
+        "duration_months": 12,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          16514.0,
+          8257.0,
+          4954.2,
+          3302.8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-07-06 00:00:00",
+        "notes": "nan",
+        "contract_link": "Award Letter",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_40",
+        "subject": "National fund",
+        "reference": "C-30691-25",
+        "status": "Signed",
+        "date_signed": "2025-07-28 00:00:00",
+        "account_manager": "Omar",
+        "contract_number": "C-30691-25",
+        "contract_value": 49000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0,
+          12250.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-06-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_41",
+        "subject": "LOSE|GAIN Gift Card Management Module CR v1.0",
+        "reference": "nan",
+        "status": "nan",
+        "date_signed": "NaT",
+        "account_manager": "nan",
+        "contract_number": "nan",
+        "contract_value": 0.0,
+        "duration_months": 12,
+        "payment_terms": "monthly",
+        "payment_terms_raw": "nan",
+        "services": [],
+        "calculated_installments": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "NaT",
+        "notes": "nan",
+        "contract_link": "nan",
+        "whmc_link": "nan"
+      },
+      {
+        "id": "contract_42",
+        "subject": "GBK - Content Entry",
+        "reference": "C-30657-25",
+        "status": "Signed",
+        "date_signed": "2025-08-27 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "C-30657-25",
+        "contract_value": 15000.0,
+        "duration_months": 12,
+        "payment_terms": "quarterly",
+        "payment_terms_raw": "Quarterly",
+        "services": [],
+        "calculated_installments": [
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0,
+          3750.0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-05 00:00:00",
+        "notes": "nan",
+        "contract_link": "Contract",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_43",
+        "subject": "ABK Wealth - Corporate Website PQ-30730-25",
+        "reference": "C-30841-25",
+        "status": "Signed",
+        "date_signed": "2025-08-25 00:00:00",
+        "account_manager": "Khaldoun",
+        "contract_number": "C-30841-25",
+        "contract_value": 6500.0,
+        "duration_months": 3,
+        "payment_terms": "milestone",
+        "payment_terms_raw": "Stage of Completion",
+        "services": [],
+        "calculated_installments": [
+          3250.0,
+          1625.0,
+          975.0,
+          650.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-25 00:00:00",
+        "notes": "nan",
+        "contract_link": "PO",
+        "whmc_link": "Profile"
+      },
+      {
+        "id": "contract_44",
+        "subject": "GIG - Content update & Maintenance 2 years",
+        "reference": "MA-30796-25",
+        "status": "Signed",
+        "date_signed": "2025-09-07 00:00:00",
+        "account_manager": "Najm",
+        "contract_number": "MA-30796-25",
+        "contract_value": 6000.0,
+        "duration_months": 24,
+        "payment_terms": "advance",
+        "payment_terms_raw": "advance",
+        "services": [
+          {
+            "type": "MA",
+            "value": 6000.0
+          }
+        ],
+        "calculated_installments": [
+          6000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "existing_payments": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "contract_date": "2025-08-26 00:00:00",
+        "notes": "nan",
+        "contract_link": "MA-CO agreemnt",
+        "whmc_link": "Profile"
+      }
+    ]
+  },
+  "summaries": {
+    "Jan25-Dec-25": {
+      "total_contracts": 46,
+      "signed_contracts": 43,
+      "total_value": 884615.0,
+      "service_breakdown": {
+        "PDD": {
+          "count": 44,
+          "total_value": 848668.0
+        },
+        "DEV": {
+          "count": 18,
+          "total_value": 403495.0
+        },
+        "ODP": {
+          "count": 11,
+          "total_value": 347158.0
+        },
+        "MA": {
+          "count": 3,
+          "total_value": 47000.0
+        },
+        "CR": {
+          "count": 11,
+          "total_value": 17985.0
+        },
+        "TSD": {
+          "count": 3,
+          "total_value": 8616.0
+        },
+        "ESD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "CSD": {
+          "count": 3,
+          "total_value": 26331.0
+        },
+        "Suhub": {
+          "count": 1,
+          "total_value": 1000.0
+        },
+        "Kmsger": {
+          "count": 0,
+          "total_value": 0
+        },
+        "SPD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "Ottu": {
+          "count": 0,
+          "total_value": 0
+        }
+      },
+      "manager_breakdown": {
+        "Omar": {
+          "count": 16,
+          "total_value": 516420.0
+        },
+        "Khaldoun": {
+          "count": 14,
+          "total_value": 151110.0
+        },
+        "Najim": {
+          "count": 11,
+          "total_value": 190120.0
+        },
+        "Najm": {
+          "count": 5,
+          "total_value": 26965.0
+        }
+      },
+      "monthly_projections": [
+        372352.0833333333,
+        118459.58333333333,
+        79789.08333333333,
+        107771.75,
+        14840.0,
+        14840.0,
+        69101.25,
+        14840.0,
+        14840.0,
+        62101.25,
+        7840.0,
+        7840.0
+      ]
+    },
+    "May25-May-26": {
+      "total_contracts": 25,
+      "signed_contracts": 25,
+      "total_value": 569328.0,
+      "service_breakdown": {
+        "PDD": {
+          "count": 23,
+          "total_value": 529968.0
+        },
+        "DEV": {
+          "count": 12,
+          "total_value": 341123.0
+        },
+        "ODP": {
+          "count": 5,
+          "total_value": 185910.0
+        },
+        "MA": {
+          "count": 1,
+          "total_value": 6000.0
+        },
+        "CR": {
+          "count": 6,
+          "total_value": 2935.0
+        },
+        "TSD": {
+          "count": 2,
+          "total_value": 2129.0
+        },
+        "ESD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "CSD": {
+          "count": 1,
+          "total_value": 16231.0
+        },
+        "Suhub": {
+          "count": 0,
+          "total_value": 0
+        },
+        "Kmsger": {
+          "count": 0,
+          "total_value": 0
+        },
+        "SPD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "Ottu": {
+          "count": 0,
+          "total_value": 0
+        }
+      },
+      "manager_breakdown": {
+        "Omar": {
+          "count": 6,
+          "total_value": 251028.0
+        },
+        "Khaldoun": {
+          "count": 10,
+          "total_value": 132760.0
+        },
+        "Najim": {
+          "count": 7,
+          "total_value": 164540.0
+        },
+        "Najm": {
+          "count": 2,
+          "total_value": 21000.0
+        }
+      },
+      "monthly_projections": [
+        229656.5,
+        87665.75,
+        58535.45,
+        61230.3,
+        14840.0,
+        14840.0,
+        32100.0,
+        14840.0,
+        14840.0,
+        25100.0,
+        7840.0,
+        7840.0
+      ]
+    },
+    "Copy of Sheet1": {
+      "total_contracts": 45,
+      "signed_contracts": 37,
+      "total_value": 810618.0,
+      "service_breakdown": {
+        "PDD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "DEV": {
+          "count": 0,
+          "total_value": 0
+        },
+        "ODP": {
+          "count": 1,
+          "total_value": 33840.0
+        },
+        "MA": {
+          "count": 1,
+          "total_value": 6000.0
+        },
+        "CR": {
+          "count": 0,
+          "total_value": 0
+        },
+        "TSD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "ESD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "CSD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "Suhub": {
+          "count": 0,
+          "total_value": 0
+        },
+        "Kmsger": {
+          "count": 0,
+          "total_value": 0
+        },
+        "SPD": {
+          "count": 0,
+          "total_value": 0
+        },
+        "Ottu": {
+          "count": 0,
+          "total_value": 0
+        }
+      },
+      "manager_breakdown": {
+        "Omar": {
+          "count": 13,
+          "total_value": 450013.0
+        },
+        "Khaldoun": {
+          "count": 11,
+          "total_value": 149485.0
+        },
+        "Najim": {
+          "count": 11,
+          "total_value": 190120.0
+        },
+        "nan": {
+          "count": 8,
+          "total_value": 0.0
+        },
+        "Najm": {
+          "count": 2,
+          "total_value": 21000.0
+        }
+      },
+      "monthly_projections": [
+        333106.0833333333,
+        101084.08333333333,
+        69363.78333333333,
+        100821.55,
+        14840.0,
+        14840.0,
+        69101.25,
+        14840.0,
+        14840.0,
+        62101.25,
+        7840.0,
+        7840.0
+      ]
+    }
+  },
+  "metadata": {
+    "processed_date": "2025-09-28T07:21:44.663767",
+    "service_types": [
+      "PDD",
+      "DEV",
+      "ODP",
+      "MA",
+      "CR",
+      "TSD",
+      "ESD",
+      "CSD",
+      "Suhub",
+      "Kmsger",
+      "SPD",
+      "Ottu"
+    ],
+    "payment_terms_mapping": {
+      "Monthly": "monthly",
+      "Quarterly": "quarterly",
+      "Yearly": "yearly",
+      "Advanced": "advance",
+      "Advance": "advance",
+      "advance": "advance",
+      "Stage of Completion": "milestone",
+      "Stage Of Completion": "milestone",
+      "Zero Cost": "zero"
+    }
+  }
+}
