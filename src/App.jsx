@@ -12,6 +12,7 @@ import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigge
 import EnhancedPaymentCalculator from './components/EnhancedPaymentCalculator.jsx'
 import ServiceBreakdown from './components/ServiceBreakdown.jsx'
 import EnhancedAnalytics from './components/EnhancedAnalytics.jsx'
+import GoogleSheetsIntegration from './components/GoogleSheetsIntegration.jsx'
 import { exportToExcel, exportToCSV } from './utils/exportUtils.js'
 import contractData from './assets/enhanced_contract_data.json'
 import './App.css'
@@ -96,6 +97,14 @@ function App() {
     if (success) {
       console.log('CSV export successful')
     }
+  }
+
+  // Handle data import from Google Sheets
+  const handleDataImport = (importedData) => {
+    // In a real application, you would merge this with existing data
+    // For now, we'll just log it
+    console.log('Imported data:', importedData)
+    // You could update the contracts state here if needed
   }
 
   return (
@@ -204,11 +213,12 @@ function App() {
 
         {/* Main Content */}
         <Tabs defaultValue="contracts" className="space-y-6">
-          <TabsList className="grid w-full grid-cols-4">
+          <TabsList className="grid w-full grid-cols-5">
             <TabsTrigger value="contracts">Contracts</TabsTrigger>
             <TabsTrigger value="analytics">Analytics</TabsTrigger>
             <TabsTrigger value="payments">Payments</TabsTrigger>
             <TabsTrigger value="services">Services</TabsTrigger>
+            <TabsTrigger value="sheets">Google Sheets</TabsTrigger>
           </TabsList>
 
           {/* Contracts Tab */}
@@ -335,6 +345,14 @@ function App() {
           {/* Services Tab */}
           <TabsContent value="services" className="space-y-6">
             <ServiceBreakdown contracts={filteredContracts} summary={summary} />
+          </TabsContent>
+
+          {/* Google Sheets Tab */}
+          <TabsContent value="sheets" className="space-y-6">
+            <GoogleSheetsIntegration 
+              contracts={filteredContracts} 
+              onDataImport={handleDataImport}
+            />
           </TabsContent>
         </Tabs>
       </div>

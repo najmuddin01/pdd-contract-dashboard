@@ -4,6 +4,12 @@ A comprehensive contract management and analytics dashboard built with React, fe
 
 ## Features
 
+### 🔗 Google Sheets Integration
+- Real-time Sync: Bidirectional sync with Google Sheets
+- Export to Sheets: Create new Google Sheets with contract data
+- Import from Sheets: Import contract data from existing spreadsheets
+- Live Collaboration: Enable team collaboration through Google Sheets
+
 ### 📊 Enhanced Analytics Dashboard
 - Win Rate Analysis: Track contract success rates with detailed metrics
 - Monthly Trends: Visualize contract signing patterns over time
@@ -65,7 +71,7 @@ A comprehensive contract management and analytics dashboard built with React, fe
 
 1. Clone the repository
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/najmuddin01/pdd-contract-dashboard.git
    cd contract-dashboard
    ```
 
@@ -74,12 +80,18 @@ A comprehensive contract management and analytics dashboard built with React, fe
    npm install
    ```
 
-3. Start development server
+3. Set up Google Sheets API (Optional - for Google Sheets integration)
+   - Go to [Google Cloud Console](https://console.cloud.google.com/)
+   - Enable Google Sheets API
+   - Create OAuth 2.0 Client ID and API Key
+   - Copy `.env.example` to `.env` and add your credentials
+
+4. Start development server
    ```bash
    npm run dev
    ```
 
-4. Build for production
+5. Build for production
    ```bash
    npm run build
    ```
